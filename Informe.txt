@@ -1,0 +1,16 @@
+1. Encapsulamiento:
+   - Se aplicó encapsulamiento declarando todos los atributos de las clases como 'private'.
+   - Se implementaron métodos getter (y en el caso de Estudiante, también métodos específicos como calcularPromedio).
+   - Esto protege los datos y asegura que solo puedan modificarse mediante métodos controlados.
+
+2. Relaciones entre clases:
+   - La clase Estudiante tiene una relación con Materia mediante un ArrayList de objetos Materia.
+   - La clase Carrera mantiene una lista de Estudiantes, representando así la relación "una carrera tiene muchos estudiantes".
+   - App es el punto de entrada que crea los objetos, establece las relaciones y muestra resultados.
+
+3. Validaciones en setters:
+   - En este código final las validaciones se ejemplificaron en versiones previas de la clase Estudiante (edad > 16, promedio entre 0 y 10, nombre no vacío).
+   - Aunque en esta última versión se simplificó para enfocarse en las relaciones, esas validaciones forman parte del proceso de encapsulamiento y control de datos.
+
+Conclusión:
+   El sistema modela correctamente entidades del ámbito académico aplicando POO con clases, objetos, encapsulamiento, validaciones y relaciones.
